@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wando Woods Gardens · Sunday Market at Wando Woods</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="Wando Woods Gardens — food grown and caught in Wando Woods and around Charleston, sold at the neighborhood market. Order ahead or buy at the booth. Next market: 3rd Sunday of the month at Wando Woods.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://wandogardens.com/">
+<meta property="og:title" content="Wando Woods Gardens">
+<meta property="og:description" content="Food grown and caught in Wando Woods and around Charleston, sold at the neighborhood market. 3rd Sunday of the month · 3–6pm · Wando Woods.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wandogardens.com/">
+<meta property="og:image" content="https://wandogardens.com/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root {
+    --cream: #f7f4ef;
+    --ink: #000;
+    --grey: #6b6b6b;
+    --hair: #e4dfd6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", Times, serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 36rem; margin: 0 auto; padding: 2.75rem 1.25rem 4rem; }
+  .hero { position: relative; width: 100%; }
+  .hero img { display: block; width: 100%; height: clamp(300px, 46vw, 560px); object-fit: cover; }
+  .hero::after {
+    content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+    background:
+      radial-gradient(58% 54% at 50% 36%, rgba(12,9,6,0.30), rgba(12,9,6,0) 72%),
+      linear-gradient(to bottom, rgba(12,9,6,0.26) 0%, rgba(12,9,6,0.08) 38%, rgba(12,9,6,0.12) 62%, rgba(12,9,6,0.30) 100%);
+  }
+  .hero-overlay {
+    position: absolute; inset: 0; z-index: 2;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 1.5rem 1.25rem 2.75rem;
+  }
+  .hero-overlay .kicker, .hero-overlay h1, .hero-overlay .lead {
+    text-shadow: 0 1px 3px rgba(0,0,0,0.8), 0 2px 20px rgba(0,0,0,0.5);
+  }
+  .hero-overlay .kicker { color: #efe9de; margin: 0 0 0.8rem; font-size: clamp(0.68rem, 1.5vw, 0.82rem); letter-spacing: 0.34em; }
+  .hero-overlay h1 { color: #FFFFFF; font-size: clamp(2.2rem, 7.5vw, 4.25rem); font-weight: 400; letter-spacing: 0.02em; margin: 0 0 0.95rem; }
+  .hero-overlay .lead { color: #F7F5F2; font-size: clamp(1.02rem, 2.4vw, 1.4rem); line-height: 1.5; max-width: 42rem; margin: 0 auto; }
+  .hero .hero-logo {
+    display: block;
+    width: clamp(110px, 20vw, 250px);
+    max-width: clamp(110px, 20vw, 250px);
+    height: auto;
+    margin: 1.9rem auto 0;
+    object-fit: contain;
+    border-bottom: 0;
+    filter: drop-shadow(0 1px 2px rgba(0,0,0,0.85)) drop-shadow(0 3px 14px rgba(0,0,0,0.5));
+  }
+  .kicker {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--grey);
+    text-align: center;
+    margin: 0 0 1.25rem;
+  }
+  .logo { display: block; width: min(240px, 58vw); height: auto; margin: 0 auto 1.5rem; }
+  h1 {
+    font-size: clamp(1.6rem, 4vw, 1.9rem);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    text-align: center;
+    margin: 0 0 0.85rem;
+  }
+  .lead { text-align: center; margin: 0 0 2.25rem; }
+  section { border-top: 1px solid var(--hair); padding: 1.5rem 0; }
+  h2 {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 500;
+    margin: 0 0 0.75rem;
+    color: var(--grey);
+  }
+  ol { margin: 0; padding-left: 1.2rem; }
+  li + li { margin-top: 0.45rem; }
+  .gallery { display: flex; flex-wrap: wrap; gap: 14px; margin: 0 0 0.85rem; }
+  .gallery figure { margin: 0; flex: 1 1 240px; border: 1px solid var(--hair); border-radius: 8px; overflow: hidden; background: var(--cream); }
+  .gallery a { display: block; }
+  .gallery img { width: 100%; display: block; aspect-ratio: 4/3; object-fit: cover; }
+  .gallery figcaption { font-size: 0.72rem; color: var(--grey); padding: 6px 8px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.04em; }
+  .disclaimer {
+    font-size: 0.75rem;
+    color: var(--grey);
+    max-width: 30rem;
+    margin: 0 auto 0.85rem;
+    line-height: 1.45;
+  }
+  footer {
+    margin-top: 2.25rem;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--grey);
+  }
+  .stock {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    line-height: 1.7;
+    text-transform: uppercase;
+    text-align: center;
+    border: 1px solid var(--ink);
+    padding: 0.95rem 1rem;
+    margin: 0 0 1.1rem;
+    color: var(--ink);
+  }
+  .stock strong { letter-spacing: 0.16em; }
+  .catch-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0; max-width: 33rem; }
+  .catch-grid figure { margin: 0; border: 1px solid var(--hair); border-radius: 8px; overflow: hidden; background: #fff; }
+  .catch-grid a { display: block; }
+  .catch-grid img { width: 100%; display: block; aspect-ratio: 3/2; max-height: 200px; object-fit: cover; }
+  .catch-grid figcaption {
+    font-size: 0.72rem; color: var(--grey); padding: 6px 8px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    letter-spacing: 0.04em;
+  }
+  @media (max-width: 560px) { .catch-grid { grid-template-columns: 1fr; } }
+  /* photo caption text hidden on request (2026-09-30) — delete this rule to bring them back */
+  .gallery figcaption, .catch-grid figcaption { display: none; }
+  section a, footer a { color: var(--ink); }
+  footer a { color: var(--grey); }
+</style>
+</head>
+<body>
+<div class="hero">
+  <img src="/media/dock/sunset-banner.jpg" alt="Lowcountry river sunset over the Ashley River — wide view" width="2200" height="916">
+  <div class="hero-overlay">
+    <p class="kicker">Sunday Market · Wando Woods</p>
+    <h1>Wando Woods Gardens</h1>
+    <p class="lead">Food grown and caught right here in Wando Woods and around Charleston — sold at the neighborhood market. Order ahead, or buy what&rsquo;s on the table at the booth.</p>
+    <img class="hero-logo" src="/mark-white.png" alt="Wando Woods Gardens mark" width="441" height="187">
+  </div>
+</div>
+  <main class="wrap">
+
+    <section>
+      <h2>Where it comes from</h2>
+      <p>Everything we sell comes through people we know — Wando Woods neighbors first, and the people Adam trains all over Charleston, senior centers included. We prefer food grown right here in the neighborhood.</p>
+    </section>
+
+    <section>
+      <h2>At the market</h2>
+      <p class="stock"><strong>On the table</strong> &middot; Shrimp — whole-head, 16&ndash;18 to the pound &middot; $7.50/lb &middot; Pecans — whole in-shell &middot; $7.00/lb, half pound $3.50 &middot; Sweet potatoes &middot; $0.50/lb &middot; Lemons &middot; 2 for $1 &middot; Grapefruit — red flesh &middot; $1.00 each</p>
+      <p>What we have changes with the season — ask before you drive out.</p>
+    </section>
+
+    <section>
+      <h2>Shrimp</h2>
+      <p>Shrimp is sold under <a href="https://wandoshrimp.com" target="_blank" rel="noopener">Wando Woods Shrimp</a> — whole-head by the pound, order ahead or at the booth.</p>
+      <div class="catch-grid">
+        <figure>
+          <a href="/media/catch/2026-10-14_catch-1.jpg"><img src="/media/catch/2026-10-14_catch-1.jpg" alt="Top-down view of whole-head shrimp in an open cooler" width="920" height="1226" loading="lazy"></a>
+          <figcaption>Whole-head, heads on &mdash; from an earlier catch</figcaption>
+        </figure>
+        <figure>
+          <a href="/media/catch/2026-10-14_catch-2.jpg"><img src="/media/catch/2026-10-14_catch-2.jpg" alt="Wide view of a cooler of whole-head shrimp" width="1000" height="750" loading="lazy"></a>
+          <figcaption>The cooler &mdash; from an earlier catch</figcaption>
+        </figure>
+        <figure>
+          <a href="/media/catch/2026-10-14_catch-3.jpg"><img src="/media/catch/2026-10-14_catch-3.jpg" alt="Hand holding whole-head shrimp, orange glove" width="1000" height="1333" loading="lazy"></a>
+          <figcaption>Landed &mdash; raw, shell on</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Next market</h2>
+      <p>
+        <strong>3rd Sunday of the month</strong><br>
+        Miner Crosby Community Center<br>
+        3901 Paramount Drive, North Charleston<br>
+        (Sunday Market at Wando Woods)<br>
+        3–6 PM
+      </p>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <ol>
+        <li><strong>Watch for the post</strong> — a few days before the market, we post what&rsquo;s coming on Facebook and Instagram.</li>
+        <li><strong>Order ahead</strong> — email or DM your name, number &amp; the amount you want. We reach out to confirm.</li>
+        <li><strong>Come to the market</strong> — pick up at the booth, 3rd Sunday of the month, 3–6 PM.</li>
+        <li><strong>Or walk up</strong> — buy what&rsquo;s left at the table — when it&rsquo;s gone, it&rsquo;s gone.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Become a supplier</h2>
+      <p>Grow it or catch it in or near Wando Woods — or you&rsquo;re one of the people Adam trains around Charleston? If you want to become a supplier, reach out — email <a href="mailto:decentralizedstrength@gmail.com">decentralizedstrength@gmail.com</a> with what you have and how much. Can&rsquo;t make it to the market? We&rsquo;ll sell it at the table and work out a deal.</p>
+    </section>
+
+<section>
+      <h2>Lowcountry evenings</h2>
+      <div class="gallery">
+        <figure>
+          <a href="/media/dock/2026-09-29_dock-sunset-1.jpg"><img src="/media/dock/2026-09-29_dock-sunset-1.jpg" alt="Lowcountry river sunset — Ashley River area (personal photo)" loading="lazy"></a>
+          <figcaption>Ashley River · dock edge (personal shot, not the harvest dock)</figcaption>
+        </figure>
+        <figure>
+          <a href="/media/dock/2026-09-29_dock-sunset-2.jpg"><img src="/media/dock/2026-09-29_dock-sunset-2.jpg" alt="Wide river sunset view — Ashley River area (personal photo)" loading="lazy"></a>
+          <figcaption>Ashley River · wider view, same evening (personal shot)</figcaption>
+        </figure>
+      </div>
+      <p class="note">Ambience only — these are local river photos, not where the food is harvested.</p>
+    </section>
+
+    <section>
+      <h2>Inquire</h2>
+      <p><a href="mailto:decentralizedstrength@gmail.com">decentralizedstrength@gmail.com</a> — what&rsquo;s at the market, ordering ahead, or questions.</p>
+    </section>
+
+    <section>
+      <h2>Find us</h2>
+      <p><a href="https://www.facebook.com/profile.php?id=61594397771869" target="_blank" rel="noopener">Facebook</a> · Wando Woods Gardens<br>
+      <a href="https://www.instagram.com/wandowoodsgardens" target="_blank" rel="noopener">Instagram</a> · @wandowoodsgardens</p>
+    </section>
+
+    <footer>
+      <p class="disclaimer">Wando Woods Gardens is a Decentralized Strength LLC farmers-market booth.</p>
+      <p>Decentralized Strength LLC · wandogardens.com</p>
+    </footer>
+  </main>
+</body>
+</html>
