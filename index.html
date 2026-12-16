@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wando Woods Gardens · Sunday Market at Wando Woods</title>
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
@@ -125,6 +124,10 @@
     color: var(--ink);
   }
   .stock strong { letter-spacing: 0.16em; }
+  .hero-banner { width: 100%; border-bottom: 1px solid var(--hair); }
+  .hero-banner img { display: block; width: 100%; height: auto; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .market-video { display: block; width: min(320px, 82vw); height: auto; margin: 0 auto 0.85rem; border-radius: 8px; background: #000; }
   .catch-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0; max-width: 33rem; }
   .catch-grid figure { margin: 0; border: 1px solid var(--hair); border-radius: 8px; overflow: hidden; background: #fff; }
   .catch-grid a { display: block; }
@@ -140,33 +143,25 @@
   section a, footer a { color: var(--ink); }
   footer a { color: var(--grey); }
 </style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Wando Woods Gardens",
-  "description": "Neighborhood seller in Wando Woods, North Charleston, South Carolina \u2014 Wando Woods Shrimp is the flagship line, alongside local produce and neighbors' goods, sold at a Sunday market.",
-  "url": "https://wandogardens.com/",
-  "email": "decentralizedstrength@gmail.com",
-  "areaServed": "Wando Woods, North Charleston, South Carolina"
-}
-</script>
 </head>
 <body>
-<div class="hero">
-  <img src="/media/dock/sunset-banner.jpg" alt="Lowcountry river sunset over the Ashley River — wide view" width="2200" height="916">
-  <div class="hero-overlay">
-    <p class="kicker">Sunday Market · Wando Woods</p>
-    <h1>Wando Woods Gardens</h1>
-    <p class="lead">Food grown and caught right here in Wando Woods and around Charleston — sold at the neighborhood market. Order ahead, or buy what&rsquo;s on the table at the booth.</p>
-    <img class="hero-logo" src="/mark-white.png" alt="Wando Woods Gardens mark" width="441" height="187">
-  </div>
+<div class="hero-banner">
+  <img src="/banner.png" alt="Wando Woods Gardens — Grown &amp; caught by your neighbors. Sunday Market · Wando Woods · 3rd Sunday of the month · Miner Crosby · 3–6 PM" width="2240" height="1120">
 </div>
+<h1 class="sr-only">Wando Woods Gardens</h1>
   <main class="wrap">
 
     <section>
       <h2>Where it comes from</h2>
       <p>Everything we sell comes through people we know — Wando Woods neighbors first, and the people Adam trains all over Charleston, senior centers included. We prefer food grown right here in the neighborhood.</p>
+    </section>
+
+    <section>
+      <h2>From the market</h2>
+      <video class="market-video" controls preload="metadata" poster="/media/market-2026-12-06.jpg" playsinline>
+        <source src="/media/market-2026-12-06.mp4" type="video/mp4">
+      </video>
+      <p>Last Sunday at Miner Crosby — the booth, the cooler, and what was on the table.</p>
     </section>
 
     <section>
